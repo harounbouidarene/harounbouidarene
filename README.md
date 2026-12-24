@@ -21,8 +21,7 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harounbouidarene&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harounbouidarene&layout=compact&theme=tokyonight)
 
-### 🏆 GitHub Trophies
-![Trophies](https://github-profile-trophy.vercel.app/?username=harounbouidarene&theme=onedark&no-frame=true)
+
 
 ### 💬 Random Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
